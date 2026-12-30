@@ -13,8 +13,6 @@ elif choice == "2":
     print("Braiding selected")
 elif choice == "3":
     print("Manicure selected")
-elif choice == "3":
-    print("Manicure selected")
 elif choice == "4":
     print("Pedicure selected")
 elif choice == "5":

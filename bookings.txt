@@ -1,6 +1,11 @@
-Edmond 0180045640 31/12
-Edmond 0180045640 31/12
-Edmond 0180045640 31/12
-Edmond 0180045640 31/12
-Edmond 0180045640 31/12  Amina
-Edmond 0180045640 31/12  Amina
+Edmond 0180045640 31/12  Brian 500 paid
+Edmond 0180045640 01/03/2027 Amina 2000
+Edmond 0180045640 31/12 Haircut  Amina 500
+edmond 0180045640 31/12 Haircut  amina 500paid cash
+edmond 0180045640 31/12 Haircut, Haircut Amina 1000 paid cash
+Edmond 0180045640 31/12 Haircut Amina 500 paid cash
+Edmond  0180045640 31/12 Haircut Amina 500 paid cash
+edmond 0180045640 31/12 Haircut Amina 500 paid cash
+EDMOND 0180045640 31/12 Haircut Amina 400 paid cash
+EDMOND 0180045640 31/12 Braiding Amina 1250 Pending-Paid mpesa 2027-01-01
+edmond 0180045640 31/12 Hair treatment Amina 950 Done-Paid cash 2027-01-02
